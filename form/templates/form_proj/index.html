@@ -1,0 +1,24 @@
+{% load static%}
+<!DOCTYPE <!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>user form</title>
+    <link rel="stylesheet" href="{% static 'form_proj/style.css' %}">
+    <script src="{% static 'form_proj/script.js'%}"></script>
+</head>
+<body>
+<form method="post">
+    {% csrf_token %}
+    <label for="name">Username</label>
+    <input type="text" id="name" name="name">
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email">
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password">
+    <input type="submit">
+</form>
+
+</body>
+</html>>

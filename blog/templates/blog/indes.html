@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>django app</title>
+    <link rel="stylesheet" href="{% static 'myblog/styles.css' %}">
+</head>
+<body>
+<h1>hello boy</h1>
+<p>my name is {{name}} and I am {{age}} years old</p>
+<a href="{% url 'hello' %}">click here</a>
+<form  method="post">
+    {% csrf_token %}
+    <input type="text" id="name" name="name" value="enter name">
+    <input type="number" id="age" name="age" value="enter age">
+    <input type="password" id="pass" name="password" value="enter password">
+    <input type="submit">
+</form>
+</body>
+</html>
